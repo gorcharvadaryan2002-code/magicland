@@ -1,0 +1,72 @@
+body {
+    background: #030116;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+}
+
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+h1 {
+    color: #eee;
+    font-size: 48px;
+    margin-bottom: 20px;
+    animation: cuku 3s alternate infinite;
+
+}
+
+@keyframes cuku {
+    0% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+p {
+    color: #eee;
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+
+}
+
+input {
+    width: 400px;
+    height: 40px;
+    border-radius: 8px;
+    border: none;
+    padding: 0 10px;
+    font-size: 16px;
+    border: none;
+    outline: none;
+    background: transparent;
+    box-shadow: inset 0 5px 5px #eee, 0 5px 5px #eee;
+    caret-color: #eee;
+    color: #eee
+}
+button {
+    width: 100px;
+    height: 40px;
+    border-radius: 8px;
+    border: none;
+    margin-left: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    background: #eee;
+    color: #030116;
+    font-weight: bold;
+    box-shadow: 0 5px 5px #00000050;
+    margin-top: 20px;
+}
